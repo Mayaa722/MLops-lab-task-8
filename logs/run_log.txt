@@ -1,0 +1,36 @@
+--- Research & Writing Swarm (Researcher -> Writer -> Reviewer Loop) ---
+Topic: How solar panels generate electricity
+
+[Supervisor]: next -> Researcher
+
+[Researcher Notes]:
+- Solar panels are made of photovoltaic cells, typically composed of silicon, which convert sunlight into electricity.  
+- When sunlight hits a solar cell, it excites electrons in the silicon, creating an electric current.  
+- This current is direct current (DC), which is then converted to alternating current (AC) by an inverter for use in homes and businesses.  
+- The efficiency of solar panels depends on factors like sunlight intensity, panel angle, and temperature.  
+- Most solar panels generate electricity only when exposed to direct sunlight, making performance lower on cloudy days or at night.  
+- Solar panels do not produce electricity from heat or stored energy; they rely on photons from sunlight.  
+- A typical residential solar panel system can generate between 250 and 400 watts per panel, depending on size and technology.
+
+[Supervisor]: next -> Writer
+
+[Writer Draft #1]:
+**How Solar Panels Generate Electricity**
+
+Solar panels are made of photovoltaic cells, usually made of silicon. When sunlight hits these cells, it excites electrons in the silicon, creating a flow of electric current. This current is direct current (DC), which is then converted to alternating current (AC) by an inverter so it can power homes and businesses.
+
+Most solar panels work only when exposed to direct sunlight. Their efficiency depends on sunlight intensity, panel angle, and temperature. They don’t generate power from heat or stored energy. A typical residential panel produces 250 to 400 watts of electricity, depending on size and technology. Performance drops on cloudy days or at night.
+
+[Supervisor]: next -> Reviewer
+
+--- Paused before ('Reviewer',) ---
+Proceed with review? (yes/no): yes
+
+[Reviewer]: Status: APPROVED. Article is accurate, clear and follows the rules.
+
+[Supervisor]: next -> FINISH
+
+--- Task Complete ---
+Final status: approved after 1 draft(s)
+Checkpoints saved for thread 'writing_run_1': 9
+[System]: Final article saved to 'article.md'
